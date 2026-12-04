@@ -262,7 +262,12 @@ def news(papers, preprints):
     by_pmid = {str(p['pmid']): p for p in papers}
     by_doi = {p['doi'].lower(): p for p in papers + preprints if p.get('doi')}
     items = []
+    hidden = [raw.get('title') or raw.get('pmid') or raw.get('date') for raw in data.get('items') or [] if raw.get('hidden')]
+    if hidden:
+        log(f'Hidden in news.yaml: {", ".join(map(str, hidden))}')
     for raw in data.get('items') or []:
+        if raw.get('hidden'):
+            continue
         it = dict(raw)
         d = it.get('date')
         if isinstance(d, datetime.date):

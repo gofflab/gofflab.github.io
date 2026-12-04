@@ -8,6 +8,7 @@
 #   pmid:   or doi: ties the item to a paper or preprint already on the Publications page
 #   image:  optional photo, {src: path under images/, alt: description}
 #   draft_flag: true marks an item as awaiting review
+#   hidden: true keeps an item off the site without deleting it
 #
 # Example:
 #   - date: 2026-01-15
@@ -20,12 +21,12 @@ draft: News items to come. Add entries to data/news.yaml.
 items:
   - date: 2026-12-03
     tag: Paper
-    #pmid: 
+    pmid: '43131373'
     draft_flag: false
     hidden: true
     title: First lab cephalopod paper published
     text: The lab's first cephalopod paper, describing our finding of a novel neurogenic tissue located outside the central brain of squid hatchlings, is now published in <em>Science</em>. 
-    link: https://www.science.org/
+    link: https://www.science.org/doi/10.1126/science.aee8374
 
   - date: 2026-11-20
     tag: Thesis Seminar

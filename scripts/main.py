@@ -408,8 +408,9 @@ def write_sitemap(site, common):
     skip = {'404.html'}
     if common['genome'].get('unlisted'):
         skip.add('octopus_genome.html')
-    if 'teaching.html' not in in_menu:
-        skip.add('teaching.html')   # draft page, not linked yet
+    for page in ('teaching.html', 'cephalopods.html'):
+        if page not in in_menu:
+            skip.add(page)   # built but not linked while it's out of the menu
     urls = []
     for _, out, _ in PAGES:
         if out in skip:
@@ -460,7 +461,8 @@ def main():
         drafts += render(env, template, out, page=out, title=title, root=root, **common)
     for old, new in REDIRECTS.items():
         if new == 'octopus_genome.html' and common['genome'].get('unlisted'):
-            new = 'cephalopods.html'
+            in_menu = {item['href'] for item in site['nav'] if item}
+            new = 'cephalopods.html' if 'cephalopods.html' in in_menu else 'index.html'
         render(env, '_redirect.html', old, target=new, root='', **common)
 
     write_sitemap(site, common)

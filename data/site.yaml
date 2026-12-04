@@ -33,7 +33,7 @@ accents:
 
 nav:
   - {label: Research, href: research.html}
-  - {label: Cephalopods, href: cephalopods.html}
+  # - {label: Cephalopods, href: cephalopods.html}   # hidden for now; uncomment to restore the menu link
   - {label: Publications, href: publications.html}
   - {label: Tools & Data, href: tools.html}
   - {label: People, href: people.html}

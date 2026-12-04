@@ -23,7 +23,6 @@ items:
     tag: Paper
     pmid: '43131373'
     draft_flag: false
-    hidden: true
     title: First lab cephalopod paper published
     text: The lab's first cephalopod paper, describing our finding of a novel neurogenic tissue located outside the central brain of squid hatchlings, is now published in <em>Science</em>. 
     link: https://www.science.org/doi/10.1126/science.aee8374

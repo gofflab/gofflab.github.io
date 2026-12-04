@@ -141,6 +141,8 @@ papers:
     themes: [fate]
   - pmid: '41889203'   # Bergles Glia paper
     themes: [fate]
+  - pmid: '43131373' # Cephalopod neurogenesis paper (Science)
+    themes: [cephalopod, neurogenesis] 
 
 preprints:
   - id: '157149'

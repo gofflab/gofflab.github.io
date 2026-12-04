@@ -51,7 +51,7 @@ frontier:
   items:
     - title: Where neurons come from
       question: How do neurons born outside the brain find their proper places?
-      text: A hatchling squid's brain is a fraction of its adult size, so new neurons must keep arriving long after the embryo is built. In juvenile hummingbird bobtail squid, <em>Euprymna berryi</em>, we labeled newly divided cells and used spatial transcriptomics to follow where they are born and where they settle. New neurons arise outside the central nervous system, in a neurogenic zone in the periocular space, and enter the brain along several migratory streams, each supplying different brain regions (Stock et al., in press). What directs each stream to its target, and how arriving neurons wire into circuits already in use, are open questions.
+      text: A hatchling squid's brain is a fraction of its adult size, so new neurons must keep arriving long after the embryo is built. In juvenile hummingbird bobtail squid, <em>Euprymna berryi</em>, we labeled newly divided cells and used spatial transcriptomics to follow where they are born and where they settle. New neurons arise outside the central nervous system, in a neurogenic zone in the periocular space, and enter the brain along several migratory streams, each supplying different brain regions (Stock et al., in press). The squid thus keeps, well past hatching, a strategy seen in octopus embryos, where newborn neurons must also migrate from germinal tissues to form different brain lobes [@deryckere2021]. What directs each stream to its target, and how arriving neurons wire into circuits already in use, are open questions.
     - title: Glia in the cephalopod brain
       question: What role(s) do non-neuronal cells play in the functioning cephalopod brain?
       text: Glia were first described in the octopus brain in 1896, yet they have received far less attention than neurons [@ponte2025]. And what little we do know about non-neuronal cell types suggests that they differ from vertebrate glia in important ways. Whether cephalopod glia also buffer ions and transmitters, fuel neurons, or tune synapses, as vertebrate glia do, is largely unexplored. We are interested in how glia contribute to the proper brain function and homeostasis in cephalopods, and how their developmental origins compare to their vertebrate counterparts.
@@ -61,9 +61,9 @@ frontier:
     - title: Cell type diversity
       question: How does a cephalopod brain generate its many kinds of neurons?
       text: Single-cell atlases now catalog neurons and glia in octopus and squid [@styfhals2022; @songcocasey2022; @duruz2023]. Neural progenitors express conserved neurogenic transcription factors such as achaete-scute and neurogenin [@deryckere2021], but cephalopods have also expanded gene families, including protocadherins and microRNAs [@albertin2015; @zolotarov2022], and extensively recode proteins using RNA editing [@liscovitchbrauer2017]. How these innovations help specify cell identity during development is largely unknown.
-    - title: A brain that keeps growing
+    - title: A brain shaped by experience
       question: How does a brain keep adding neurons while it is already in use?
-      text: Young cephalopods must hunt and evade predators with a brain far smaller than an adult's. Neurogenesis continues after hatching, at least in tissues such as the cuttlefish retina [@ariasmontecino2024]. Where new neurons arise in the growing brain, how they join working circuits, and how experience shapes this growth are open questions, and central to <a href="research.html#interests">our own work</a>.
+      text: New neurons keep arriving in the adult cephalopod brain, in centers for learning, memory, and sensory integration. In young cuttlefish, memory abilities emerge in the weeks after hatching as the vertical lobe, a center for learning, matures [@dickel1997; @agin2006]. Reproduction can transform the whole animal. After a female octopus mates, her optic glands, the counterpart of the vertebrate pituitary, change their hormone output and she declines toward death; removing the glands reverses this course [@wang2018; @wang2022]. Aging cuttlefish show degeneration in parts of the brain and weaker long-term memory [@chichery1992], yet they keep episodic-like memory into old age [@schnell2021]. Whether learning, reproduction, and aging change where new neurons are born, how many arise, and what they become is unknown, and we can now ask these questions with the tools we use to follow newborn neurons in juvenile squid.
     - title: Development in a changing ocean
       question: How do temperature, salinity, and ocean acidification shape the developing nervous system?
       text: Cephalopod embryos develop at the temperature of the surrounding sea. Chronic heat stress turns down genes for nervous system development in octopus embryos [@galindotorres2024], and octopuses change RNA editing at more than 13,000 codons, many in neural proteins, after a shift in water temperature [@birk2023]. Whether such flexibility protects the developing brain as oceans warm remains to be seen.
@@ -359,3 +359,67 @@ references:
     journal: Brain Behav Evol
     volume: "100:246–262"
     doi: 10.1159/000545910
+  agin2006:
+    cite: Agin et al.
+    year: 2006
+    authors: Agin V, Poirier R, Chichery R, et al.
+    title: Developmental study of multiple memory stages in the cuttlefish, <em>Sepia officinalis</em>
+    journal: Neurobiol Learn Mem
+    volume: "86:264–269"
+    doi: 10.1016/j.nlm.2006.04.001
+  bertapelle2017:
+    cite: Bertapelle et al.
+    year: 2017
+    authors: Bertapelle C, Polese G, Di Cosmo A
+    title: "Enriched environment increases PCNA and PARP1 levels in <em>Octopus vulgaris</em> central nervous system: first evidence of adult neurogenesis in Lophotrochozoa"
+    journal: J Exp Zool B Mol Dev Evol
+    volume: "328:347–359"
+    doi: 10.1002/jez.b.22735
+  chichery1992:
+    cite: Chichery & Chichery
+    year: 1992
+    authors: Chichery MP, Chichery R
+    title: Behavioural and neurohistological changes in aging <em>Sepia</em>
+    journal: Brain Res
+    volume: "574:77–84"
+    doi: 10.1016/0006-8993(92)90802-g
+  dickel1997:
+    cite: Dickel et al.
+    year: 1997
+    authors: Dickel L, Chichery MP, Chichery R
+    title: Postembryonic maturation of the vertical lobe complex and early development of predatory behavior in the cuttlefish (<em>Sepia officinalis</em>)
+    journal: Neurobiol Learn Mem
+    volume: "67:150–160"
+    doi: 10.1006/nlme.1996.3754
+  dicosmo2018:
+    cite: Di Cosmo et al.
+    year: 2018
+    authors: Di Cosmo A, Bertapelle C, Porcellini A, et al.
+    title: Magnitude assessment of adult neurogenesis in the <em>Octopus vulgaris</em> brain using a flow cytometry-based technique
+    journal: Front Physiol
+    volume: "9:1050"
+    doi: 10.3389/fphys.2018.01050
+  schnell2021:
+    cite: Schnell et al.
+    year: 2021
+    authors: Schnell AK, Clayton NS, Hanlon RT, et al.
+    title: Episodic-like memory is preserved with age in cuttlefish
+    journal: Proc Biol Sci
+    volume: "288:20211052"
+    doi: 10.1098/rspb.2021.1052
+  wang2018:
+    cite: Wang & Ragsdale
+    year: 2018
+    authors: Wang ZY, Ragsdale CW
+    title: Multiple optic gland signaling pathways implicated in octopus maternal behaviors and death
+    journal: J Exp Biol
+    volume: "221:jeb185751"
+    doi: 10.1242/jeb.185751
+  wang2022:
+    cite: Wang et al.
+    year: 2022
+    authors: Wang ZY, Pergande MR, Ragsdale CW, et al.
+    title: Steroid hormones of the octopus self-destruct system
+    journal: Curr Biol
+    volume: "32:2572–2579.e4"
+    doi: 10.1016/j.cub.2022.04.043

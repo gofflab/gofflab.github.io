@@ -8,8 +8,6 @@ hero:
     - {label: Our research, href: research.html}
 
 approach:
-  # DRAFT wording taken directly from the refresh brief; to be rewritten together.
-  draft_flag: true
   kicker: Computational and experimental molecular neuroscience
   pillars:
     - title: Develop

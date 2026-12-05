@@ -51,7 +51,8 @@
     </details>
     {% endif %}
   </div>
-  {{ metrics('pmid', p.pmid, doi=p.doi, pmid=p.pmid) }}
+  {# Altmetric looks papers up by DOI (its primary key; a new PMID can take days to link), PMID if no DOI. #}
+  {% if p.doi %}{{ metrics('doi', p.doi, doi=p.doi) }}{% else %}{{ metrics('pmid', p.pmid, pmid=p.pmid) }}{% endif %}
 </li>
 {%- endmacro %}
 
